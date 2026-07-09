@@ -14,23 +14,6 @@
 # ==============================================
 
 
-import subprocess
-import urllib.request
-
-def install_cloudflared():
-    if not os.path.exists("./cloudflared"):
-        print("📥 Cloudflared download ho raha hai...")
-        # Linux x86_64 ke liye binary URL (Simran Hosting/Linux servers ke liye)
-        url = "https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64"
-        urllib.request.urlretrieve(url, "./cloudflared")
-        
-        # Isko chalane ki permission (executable) dena
-        os.chmod("./cloudflared", 0o755)
-        print("✅ Cloudflared successfully install ho gaya!")
-
-# Isko call karein taaki bot chalne se pehle install ho jaye
-install_cloudflared()
-
 import os
 import pty
 import threading
