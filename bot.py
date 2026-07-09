@@ -40,7 +40,7 @@ from logging.handlers import RotatingFileHandler
 # ══════════════════════════════════════════
 # ⌬ CONFIGURATION
 # ══════════════════════════════════════════
-BOT_TOKEN = os.getenv("BOT_TOKEN")
+BOT_TOKEN = "8029458093:AAHiSeosPyK_h3fi00nF9LecAJzoTxj2h-A"
 MAIN_ADMIN_ID  = 7981894574
 PORT           = 8080
 BASE_DIR       = os.getcwd()
